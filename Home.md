@@ -6,3 +6,7 @@
 
 </div>
 
+# 이용 가이드
+
+- [한국어](https://github.com/dunggeun/up/wiki/01.-Guide(ko))
+- English(준비 중..)
